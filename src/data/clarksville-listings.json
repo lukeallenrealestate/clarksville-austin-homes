@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:02:42.209Z",
+  "generatedAt": "2026-11-30T23:57:22.613Z",
   "source": "MLS Grid (Unlock MLS / ACTRIS)",
   "boundary": "Clarksville polygon, 78703",
   "forSale": [
@@ -1822,7 +1822,7 @@
         "bungalow"
       ],
       "status": "active",
-      "price": 1800000,
+      "price": 1749000,
       "beds": 3,
       "baths": 2,
       "sqft": 1588,
