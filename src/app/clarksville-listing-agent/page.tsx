@@ -152,7 +152,7 @@ export default function ListingAgentMoneyPage() {
             { v: "5.0", l: "Google rating" },
             { v: `${REVIEW_AGG.reviewCount}`, l: "5-star reviews" },
             { v: "$20M+", l: "Team listings" },
-            { v: "6 yrs", l: "Licensed REALTOR" },
+            { v: "2022", l: "Licensed since" },
           ].map((s) => (
             <div key={s.l}>
               <div className="font-display font-num text-3xl text-ink sm:text-4xl">{s.v}</div>

@@ -20,7 +20,7 @@ export const CLARKSVILLE_PROJECT = {
 
 /** Headline proof points for the stat row. All verifiable. */
 export const PROFILE_STATS: { value: string; label: string; sub?: string }[] = [
-  { value: "6 yrs", label: "Licensed REALTOR", sub: "TREC #788149" },
+  { value: "2022", label: "Licensed since", sub: "TREC #788149, issued June 30, 2022" },
   { value: "$20M+", label: "Team Listings", sub: "On and off market" },
   { value: "5.0", label: "Google Rating", sub: "Verified client reviews" },
   { value: "10", label: "Clarksville Residences", sub: "The Clarksville sales team" },
