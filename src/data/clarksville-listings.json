@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:38:23.461Z",
+  "generatedAt": "2026-12-06T19:05:50.093Z",
   "source": "MLS Grid (Unlock MLS / ACTRIS)",
   "boundary": "Clarksville polygon, 78703",
   "forSale": [
@@ -454,6 +454,156 @@
       "isSample": false
     },
     {
+      "id": "ACT9162204",
+      "slug": "1104-maufrais-st",
+      "address": "1104  Maufrais St",
+      "propertyType": "single-family",
+      "categories": [
+        "single-family",
+        "luxury",
+        "new-construction",
+        "bungalow"
+      ],
+      "status": "active",
+      "price": 3450000,
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3651,
+      "yearBuilt": 2026,
+      "lotSizeAcres": 0.1552,
+      "listDate": "2026-12-05",
+      "description": "Welcome to 1104 Maufrais, a Modern New Construction Home in the heart of Clarksville, built by Vinson Radke Homes. This residence showcases exquisite architecture, luxurious finishes and thoughtful layout. Designed with family living in mind, this sun-filled residence offers a seamless blend of elegance and functionality. Featuring 5 bedrooms and 4-bathrooms, this home offers ample space for both relaxation and entertainment. Could also be utilized as 3 Bedroom and 2 Offices. This 3651 sq ft single family home has alley access with garage apartment (1 Bed 1 Bath) to use for extra space or income producing opportunities! Designed with a focus on clarksville’s bungalow charm mixed with today’s modern luxury deems this project The Shades of Bungalow. One block from West Austin Dog Park that is getting expansive renovation to the playground, walkways, dog run and amenities.Conveniently located within walking distance to popular eateries along West Lynn- Josephine House, Jeffrey’s, Galaxy Cafe, Medici Coffee & Howler Brother HQ to name a few. Room for a Pool.",
+      "listOffice": "LPT Realty LLC - Ascend Group",
+      "listAgent": "Laura Vinson",
+      "geo": {
+        "lat": 30.27883385,
+        "lng": -97.75733174
+      },
+      "photos": [
+        {
+          "src": "/listings/ACT9162204/00.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Modern architecture with clean lines and large wi"
+        },
+        {
+          "src": "/listings/ACT9162204/01.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "A modern facade with varied materials and sharp l"
+        },
+        {
+          "src": "/listings/ACT9162204/02.jpg",
+          "width": 1500,
+          "height": 998,
+          "alt": "Modern architecture showcases towering windows an"
+        },
+        {
+          "src": "/listings/ACT9162204/03.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "An inviting covered patio with a paved surface ex"
+        },
+        {
+          "src": "/listings/ACT9162204/04.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "A modern garage with an upper-level dormer provid"
+        },
+        {
+          "src": "/listings/ACT9162204/05.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "A striking modern entryway features a wooden ceil"
+        },
+        {
+          "src": "/listings/ACT9162204/06.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Culinary aspirations meet sophisticated design in"
+        },
+        {
+          "src": "/listings/ACT9162204/07.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Blonde hardwood floors extend across this versati"
+        },
+        {
+          "src": "/listings/ACT9162204/08.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "A well-lit kitchen with sleek wooden cabinetry an"
+        },
+        {
+          "src": "/listings/ACT9162204/09.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "An inviting kitchen with a central island and a b"
+        },
+        {
+          "src": "/listings/ACT9162204/10.jpg",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Marble countertops and a gold faucet create a ref"
+        },
+        {
+          "src": "/listings/ACT9162204/11.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Floor-to-ceiling windows illuminate this expansiv"
+        },
+        {
+          "src": "/listings/ACT9162204/12.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Floor-to-ceiling windows and a fireplace define t"
+        },
+        {
+          "src": "/listings/ACT9162204/13.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Blonde wood flooring unifies the open-concept liv"
+        },
+        {
+          "src": "/listings/ACT9162204/14.jpg",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Well-lit living room offers a sleek fireplace, bu"
+        },
+        {
+          "src": "/listings/ACT9162204/15.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "A spacious room offers ample natural light throug"
+        },
+        {
+          "src": "/listings/ACT9162204/16.jpg",
+          "width": 1248,
+          "height": 832,
+          "alt": "A well-appointed home office boasts built-in shel"
+        },
+        {
+          "src": "/listings/ACT9162204/17.jpg",
+          "width": 1500,
+          "height": 1000,
+          "alt": "Light wood flooring and bright white walls create"
+        },
+        {
+          "src": "/listings/ACT9162204/18.jpg",
+          "width": 1600,
+          "height": 1064,
+          "alt": "A well-appointed bathroom features a striking mar"
+        },
+        {
+          "src": "/listings/ACT9162204/19.jpg",
+          "width": 1600,
+          "height": 1064,
+          "alt": "Blonde wood stairs lead to upper levels, compleme"
+        }
+      ],
+      "isSample": false
+    },
+    {
       "id": "ACT4811877",
       "slug": "1006-baylor-st-304-304",
       "address": "1006  Baylor St  #304",
@@ -465,7 +615,7 @@
         "new-construction"
       ],
       "status": "active",
-      "price": 3695000,
+      "price": 3395000,
       "beds": 3,
       "baths": 3.5,
       "sqft": 3744,
@@ -617,7 +767,7 @@
         "new-construction"
       ],
       "status": "active",
-      "price": 3395000,
+      "price": 3195000,
       "beds": 3,
       "baths": 4,
       "sqft": 3575,
@@ -769,7 +919,7 @@
         "new-construction"
       ],
       "status": "active",
-      "price": 3175000,
+      "price": 3000000,
       "beds": 3,
       "baths": 3.5,
       "sqft": 3290,
@@ -905,158 +1055,6 @@
           "width": 1200,
           "height": 900,
           "alt": "1006  Baylor St  #303, Clarksville, Austin, photo 20"
-        }
-      ],
-      "isSample": false
-    },
-    {
-      "id": "ACT4148495",
-      "slug": "1006-baylor-st-201-201",
-      "address": "1006  Baylor St  #201",
-      "unit": "Unit 201",
-      "propertyType": "condo",
-      "categories": [
-        "condo",
-        "luxury",
-        "new-construction"
-      ],
-      "status": "active",
-      "price": 3095000,
-      "beds": 3,
-      "baths": 3.5,
-      "sqft": 3575,
-      "yearBuilt": 2025,
-      "lotSizeAcres": 0,
-      "listDate": "2026-09-09",
-      "description": "Residence 201 at The Colorfield is a 3,575 square foot corner residence in Clarksville, designed by Alterstudio Architecture and defined by expansive glass, natural light, and a warm, refined material palette. Floor to ceiling curtain wall glass wraps the residence, capturing eastern exposure and views toward Downtown Austin and the Texas Capitol.\n\nThe single level floor plan offers three bedrooms, three and one half baths, and a versatile den that can serve as a private office, media room, library, or additional guest space. Two secondary bedrooms each open to a private balcony, while a separate covered terrace creates an additional outdoor living area.\n\nThe primary suite is designed as a private retreat with a generous walk-in closet and spa inspired bath featuring a freestanding soaking tub and dual vanities. Throughout the residence, wide plank white oak flooring, light oak millwork, white and light toned stone, and carefully considered architectural details create an interior that feels bright, natural, and timeless.\n\nA chef's kitchen with Gaggenau appliances, generous storage, and open living and dining spaces completes the residence. Two reserved garage parking spaces are included.\n\nThe Colorfield is an intimate collection of just ten luxury condominiums in the heart of Clarksville and Old West Austin. Residents enjoy a secure parking garage, staffed concierge and front desk, and two elevators serving the building, all within minutes of Downtown Austin, the Texas Capitol, Lady Bird Lake, and some of Austin's most celebrated restaurants, shops, and cultural destinations.\n\nConstruction is complete, and Residence 201 is available now.",
-      "listOffice": "Kuper Sotheby's Int'l Realty",
-      "listAgent": "Bridget Ramey",
-      "hoaFee": 2457,
-      "hoaFrequency": "Monthly",
-      "geo": {
-        "lat": 30.27605937,
-        "lng": -97.75309943
-      },
-      "photos": [
-        {
-          "src": "/listings/ACT4148495/00.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 1"
-        },
-        {
-          "src": "/listings/ACT4148495/01.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 2"
-        },
-        {
-          "src": "/listings/ACT4148495/02.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 3"
-        },
-        {
-          "src": "/listings/ACT4148495/03.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 4"
-        },
-        {
-          "src": "/listings/ACT4148495/04.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 5"
-        },
-        {
-          "src": "/listings/ACT4148495/05.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 6"
-        },
-        {
-          "src": "/listings/ACT4148495/06.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 7"
-        },
-        {
-          "src": "/listings/ACT4148495/07.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 8"
-        },
-        {
-          "src": "/listings/ACT4148495/08.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 9"
-        },
-        {
-          "src": "/listings/ACT4148495/09.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 10"
-        },
-        {
-          "src": "/listings/ACT4148495/10.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 11"
-        },
-        {
-          "src": "/listings/ACT4148495/11.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 12"
-        },
-        {
-          "src": "/listings/ACT4148495/12.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 13"
-        },
-        {
-          "src": "/listings/ACT4148495/13.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 14"
-        },
-        {
-          "src": "/listings/ACT4148495/14.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 15"
-        },
-        {
-          "src": "/listings/ACT4148495/15.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 16"
-        },
-        {
-          "src": "/listings/ACT4148495/16.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 17"
-        },
-        {
-          "src": "/listings/ACT4148495/17.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 18"
-        },
-        {
-          "src": "/listings/ACT4148495/18.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 19"
-        },
-        {
-          "src": "/listings/ACT4148495/19.jpg",
-          "width": 1800,
-          "height": 1350,
-          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 20"
         }
       ],
       "isSample": false
@@ -1206,6 +1204,158 @@
           "width": 2048,
           "height": 1362,
           "alt": "1102  Charlotte St, Clarksville, Austin, photo 20"
+        }
+      ],
+      "isSample": false
+    },
+    {
+      "id": "ACT4148495",
+      "slug": "1006-baylor-st-201-201",
+      "address": "1006  Baylor St  #201",
+      "unit": "Unit 201",
+      "propertyType": "condo",
+      "categories": [
+        "condo",
+        "luxury",
+        "new-construction"
+      ],
+      "status": "active",
+      "price": 2995000,
+      "beds": 3,
+      "baths": 3.5,
+      "sqft": 3575,
+      "yearBuilt": 2025,
+      "lotSizeAcres": 0,
+      "listDate": "2026-09-09",
+      "description": "Residence 201 at The Colorfield is a 3,575 square foot corner residence in Clarksville, designed by Alterstudio Architecture and defined by expansive glass, natural light, and a warm, refined material palette. Floor to ceiling curtain wall glass wraps the residence, capturing eastern exposure and views toward Downtown Austin and the Texas Capitol.\n\nThe single level floor plan offers three bedrooms, three and one half baths, and a versatile den that can serve as a private office, media room, library, or additional guest space. Two secondary bedrooms each open to a private balcony, while a separate covered terrace creates an additional outdoor living area.\n\nThe primary suite is designed as a private retreat with a generous walk-in closet and spa inspired bath featuring a freestanding soaking tub and dual vanities. Throughout the residence, wide plank white oak flooring, light oak millwork, white and light toned stone, and carefully considered architectural details create an interior that feels bright, natural, and timeless.\n\nA chef's kitchen with Gaggenau appliances, generous storage, and open living and dining spaces completes the residence. Two reserved garage parking spaces are included.\n\nThe Colorfield is an intimate collection of just ten luxury condominiums in the heart of Clarksville and Old West Austin. Residents enjoy a secure parking garage, staffed concierge and front desk, and two elevators serving the building, all within minutes of Downtown Austin, the Texas Capitol, Lady Bird Lake, and some of Austin's most celebrated restaurants, shops, and cultural destinations.\n\nConstruction is complete, and Residence 201 is available now.",
+      "listOffice": "Kuper Sotheby's Int'l Realty",
+      "listAgent": "Bridget Ramey",
+      "hoaFee": 2457,
+      "hoaFrequency": "Monthly",
+      "geo": {
+        "lat": 30.27605937,
+        "lng": -97.75309943
+      },
+      "photos": [
+        {
+          "src": "/listings/ACT4148495/00.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 1"
+        },
+        {
+          "src": "/listings/ACT4148495/01.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 2"
+        },
+        {
+          "src": "/listings/ACT4148495/02.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 3"
+        },
+        {
+          "src": "/listings/ACT4148495/03.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 4"
+        },
+        {
+          "src": "/listings/ACT4148495/04.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 5"
+        },
+        {
+          "src": "/listings/ACT4148495/05.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 6"
+        },
+        {
+          "src": "/listings/ACT4148495/06.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 7"
+        },
+        {
+          "src": "/listings/ACT4148495/07.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 8"
+        },
+        {
+          "src": "/listings/ACT4148495/08.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 9"
+        },
+        {
+          "src": "/listings/ACT4148495/09.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 10"
+        },
+        {
+          "src": "/listings/ACT4148495/10.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 11"
+        },
+        {
+          "src": "/listings/ACT4148495/11.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 12"
+        },
+        {
+          "src": "/listings/ACT4148495/12.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 13"
+        },
+        {
+          "src": "/listings/ACT4148495/13.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 14"
+        },
+        {
+          "src": "/listings/ACT4148495/14.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 15"
+        },
+        {
+          "src": "/listings/ACT4148495/15.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 16"
+        },
+        {
+          "src": "/listings/ACT4148495/16.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 17"
+        },
+        {
+          "src": "/listings/ACT4148495/17.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 18"
+        },
+        {
+          "src": "/listings/ACT4148495/18.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 19"
+        },
+        {
+          "src": "/listings/ACT4148495/19.jpg",
+          "width": 1800,
+          "height": 1350,
+          "alt": "1006  Baylor St  #201, Clarksville, Austin, photo 20"
         }
       ],
       "isSample": false
@@ -1806,154 +1956,6 @@
           "width": 2048,
           "height": 1364,
           "alt": "1701 W 11th St, Clarksville, Austin, photo 20"
-        }
-      ],
-      "isSample": false
-    },
-    {
-      "id": "ACT6790121",
-      "slug": "1800-w-10th-st",
-      "address": "1800 W 10th St",
-      "propertyType": "single-family",
-      "categories": [
-        "single-family",
-        "bungalow"
-      ],
-      "status": "pending",
-      "price": 1399900,
-      "beds": 3,
-      "baths": 2.5,
-      "sqft": 2192,
-      "yearBuilt": 1980,
-      "lotSizeAcres": 0.1452,
-      "listDate": "2026-09-03",
-      "description": "There simply aren't many homes like this left in Austin. This 2,200 square foot reverse-floorplan, bungalow sits tucked into one of the city's oldest and most beloved neighborhoods, surrounded by mature, wild landscaping that gives it the feel of a treehouse in the middle of everything. The first thing to greet you before you walk into the house is the Austin skyline - unobstructed and genuinely stunning. The main living level has been updated beautifully - a big, well-designed kitchen with a huge custom island, two living areas, and a dedicated office with an adjacent half bath. Out back, large sliding glass doors open onto a wraparound deck that disappears into the tree canopy. It's private in a way that's hard to describe. All three bedrooms are downstairs, away from the living areas. The primary bath has been upgraded with high-quality fixtures and finishes, a stand-alone tub, and large, doorless walk-in shower. Out back off the primary suite is a custom built four-person sauna with a sleek cold plunge tub for your morning rituals. Newer siding and paint on the exterior, and the yard maintenance is about as close to zero as it gets - no lawnmower required. The neighbor situation is genuinely unusual in the best way. Of the three surrounding properties, one is a the Clarksville Neighborhood Center and the other is the community health center, open only on weekdays until 4pm and closed on the weekends so there is always parking available for your dinner or party guests. It is remarkably quiet here and the privacy is unmatched. Above all, the walkability speaks for itself. Deep Eddy Pool, Town Lake Trail, Zilker Park, Fresh Plus, Medici, Taco Flats, Jeffrey's, Josephine House, Pool Burger, Deep Eddy Cabaret, Donn's Depot, the Mean Eyed Cat - all of it on foot. Adding to its unique history, the property was once owned by Whole Foods founder John Mackey. A rare Clarksville find offering style, privacy, incredible views, and one of Austin’s most coveted locations.",
-      "listOffice": "Bramlett Partners",
-      "listAgent": "Jeremy Vandermause",
-      "geo": {
-        "lat": 30.28129819,
-        "lng": -97.76383509
-      },
-      "photos": [
-        {
-          "src": "/listings/ACT6790121/00.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 1"
-        },
-        {
-          "src": "/listings/ACT6790121/01.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 2"
-        },
-        {
-          "src": "/listings/ACT6790121/02.jpg",
-          "width": 2048,
-          "height": 1533,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 3"
-        },
-        {
-          "src": "/listings/ACT6790121/03.jpg",
-          "width": 2048,
-          "height": 1533,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 4"
-        },
-        {
-          "src": "/listings/ACT6790121/04.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 5"
-        },
-        {
-          "src": "/listings/ACT6790121/05.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 6"
-        },
-        {
-          "src": "/listings/ACT6790121/06.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 7"
-        },
-        {
-          "src": "/listings/ACT6790121/07.jpg",
-          "width": 2048,
-          "height": 1362,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 8"
-        },
-        {
-          "src": "/listings/ACT6790121/08.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 9"
-        },
-        {
-          "src": "/listings/ACT6790121/09.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 10"
-        },
-        {
-          "src": "/listings/ACT6790121/10.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 11"
-        },
-        {
-          "src": "/listings/ACT6790121/11.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 12"
-        },
-        {
-          "src": "/listings/ACT6790121/12.jpg",
-          "width": 2048,
-          "height": 1364,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 13"
-        },
-        {
-          "src": "/listings/ACT6790121/13.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 14"
-        },
-        {
-          "src": "/listings/ACT6790121/14.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 15"
-        },
-        {
-          "src": "/listings/ACT6790121/15.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 16"
-        },
-        {
-          "src": "/listings/ACT6790121/16.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 17"
-        },
-        {
-          "src": "/listings/ACT6790121/17.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 18"
-        },
-        {
-          "src": "/listings/ACT6790121/18.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 19"
-        },
-        {
-          "src": "/listings/ACT6790121/19.jpg",
-          "width": 2048,
-          "height": 1365,
-          "alt": "1800 W 10th St, Clarksville, Austin, photo 20"
         }
       ],
       "isSample": false
