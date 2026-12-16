@@ -21,6 +21,7 @@
 import { writeFileSync, mkdirSync, rmSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 
 const TOKEN = process.env.MLS_GRID_TOKEN;
 if (!TOKEN) {
@@ -61,6 +62,43 @@ const BUILDINGS = [
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const auth = { Authorization: `Bearer ${TOKEN}`, "Accept-Encoding": "gzip" };
 
+/*
+ * All of Luke's sites share one MLS Grid account, limited to 2 requests per
+ * second in total. Going over gets every site shut off for up to an hour, and
+ * GitHub often starts several sites' jobs within the same few minutes. So each
+ * request first waits its turn in one shared line, run by austintxhomes.co. If
+ * that line cannot be reached, go slowly enough to be safe without it.
+ */
+const TURN_URL = "https://austintxhomes.co/api/mls-slot";
+const TURN_KEY = createHash("sha256").update(TOKEN.trim()).digest("hex");
+async function waitTurn() {
+  try {
+    const res = await fetch(TURN_URL, {
+      headers: { "x-slot-key": TURN_KEY },
+      signal: AbortSignal.timeout(45_000),
+    });
+    if (res.ok) return;
+    console.warn(`  shared line answered ${res.status}, going slowly instead`);
+  } catch (e) {
+    console.warn(`  shared line unreachable (${e.message}), going slowly instead`);
+  }
+  await sleep(4000);
+}
+
+/** One MLS Grid API call. A 429 means the account is shut off: stop, do not push. */
+async function mlsJson(url) {
+  for (let attempt = 1; ; attempt++) {
+    await waitTurn();
+    const res = await fetch(url, { headers: auth });
+    if (res.ok) return res.json();
+    if (res.status >= 500 && attempt < 3) {
+      await sleep(5000 * attempt);
+      continue;
+    }
+    throw new Error(`HTTP ${res.status}: ${await res.text()}`);
+  }
+}
+
 const SCAN_SELECT = [
   "ListingId", "UnparsedAddress", "PostalCode", "Latitude", "Longitude",
   "StandardStatus", "MlsStatus", "PropertyType", "PropertySubType", "ListPrice",
@@ -91,21 +129,18 @@ const isClarksville = (r) =>
  */
 async function scanIds(status) {
   const filter = `OriginatingSystemName eq 'actris' and PropertyType eq 'Residential' and StandardStatus eq '${status}'`;
-  let url = `${BASE}?$filter=${encodeURIComponent(filter)}&$select=${SCAN_SELECT}&$top=1000`;
+  let url = `${BASE}?$filter=${encodeURIComponent(filter)}&$select=${SCAN_SELECT}&$top=5000`;
   const ids = [];
   let pages = 0;
   let total = 0;
   while (url && pages < 50) {
-    const res = await fetch(url, { headers: auth });
-    if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`);
-    const j = await res.json();
+    const j = await mlsJson(url);
     for (const r of j.value || []) {
       if (isClarksville(r)) ids.push(r.ListingId);
     }
     total += (j.value || []).length;
     pages++;
     url = j["@odata.nextLink"] || null;
-    await sleep(300);
   }
   console.log(`  ${status}: scanned ${total} in ${ZIP} across ${pages} pages, kept ${ids.length} in box`);
   return ids;
@@ -119,11 +154,8 @@ async function fetchDetails(ids) {
     const orClause = chunk.map((id) => `ListingId eq '${id}'`).join(" or ");
     const filter = `OriginatingSystemName eq 'actris' and (${orClause})`;
     const url = `${BASE}?$filter=${encodeURIComponent(filter)}&$expand=Media&$top=10`;
-    const res = await fetch(url, { headers: auth });
-    if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`);
-    const j = await res.json();
+    const j = await mlsJson(url);
     out.push(...(j.value || []));
-    await sleep(400);
   }
   return out;
 }
@@ -218,18 +250,20 @@ async function downloadPhotos(listingId, media, address) {
     let ok = existsSync(full);
     if (!ok) {
       try {
-        let res;
-        for (let attempt = 0; attempt < 4; attempt++) {
-          res = await fetch(m.MediaURL);
-          if (res.status !== 429) break;
-          await sleep(1500 * (attempt + 1));
+        await waitTurn();
+        const res = await fetch(m.MediaURL);
+        if (res.status === 429) {
+          // MLS Grid allows one download per photo per hour, so trying again
+          // now cannot work. Stop here and let the next run pick up at this
+          // photo: skipping it would save the next photo under its number.
+          console.warn(`    photo ${n} not available yet, continuing next run`);
+          break;
         }
-        if (res && res.ok) {
+        if (res.ok) {
           writeFileSync(full, Buffer.from(await res.arrayBuffer()));
           ok = true;
-          await sleep(150);
         } else {
-          console.warn(`    photo ${n} HTTP ${res ? res.status : "error"}, skipping`);
+          console.warn(`    photo ${n} HTTP ${res.status}, skipping`);
         }
       } catch (e) {
         console.warn(`    photo ${n} failed: ${e.message}`);

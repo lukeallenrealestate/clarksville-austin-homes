@@ -6,12 +6,26 @@ name: Sync Clarksville listings
 
 on:
   schedule:
-    - cron: "0 11 * * *" # daily at 11:00 UTC (~6am Central)
+    # Every 3 hours. GitHub often starts scheduled jobs hours late, so the exact
+    # minute does not keep the sites apart; the shared line in the script does.
+    - cron: "32 */3 * * *"
   workflow_dispatch: {} # allow manual runs
+  # Also run when the script or this schedule changes, so a fix shows up at once.
+  push:
+    branches: [main]
+    paths:
+      - scripts/sync-listings.mjs
+      - .github/workflows/sync-listings.yml
+
+# One sync at a time; a second trigger waits for the first to finish.
+concurrency:
+  group: sync-listings
+  cancel-in-progress: false
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
