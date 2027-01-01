@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:38:58.042Z",
+  "generatedAt": "2027-01-01T23:58:13.898Z",
   "source": "MLS Grid (Unlock MLS / ACTRIS)",
   "boundary": "Clarksville polygon, 78703",
   "forSale": [
@@ -785,7 +785,128 @@
         "lat": 30.28105935,
         "lng": -97.76124568
       },
-      "photos": [],
+      "photos": [
+        {
+          "src": "/listings/ACT4478418/00.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 1"
+        },
+        {
+          "src": "/listings/ACT4478418/01.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 2"
+        },
+        {
+          "src": "/listings/ACT4478418/02.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 3"
+        },
+        {
+          "src": "/listings/ACT4478418/03.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 4"
+        },
+        {
+          "src": "/listings/ACT4478418/04.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 5"
+        },
+        {
+          "src": "/listings/ACT4478418/05.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 6"
+        },
+        {
+          "src": "/listings/ACT4478418/06.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 7"
+        },
+        {
+          "src": "/listings/ACT4478418/07.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 8"
+        },
+        {
+          "src": "/listings/ACT4478418/08.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 9"
+        },
+        {
+          "src": "/listings/ACT4478418/09.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 10"
+        },
+        {
+          "src": "/listings/ACT4478418/10.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 11"
+        },
+        {
+          "src": "/listings/ACT4478418/11.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 12"
+        },
+        {
+          "src": "/listings/ACT4478418/12.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 13"
+        },
+        {
+          "src": "/listings/ACT4478418/13.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 14"
+        },
+        {
+          "src": "/listings/ACT4478418/14.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 15"
+        },
+        {
+          "src": "/listings/ACT4478418/15.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 16"
+        },
+        {
+          "src": "/listings/ACT4478418/16.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 17"
+        },
+        {
+          "src": "/listings/ACT4478418/17.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 18"
+        },
+        {
+          "src": "/listings/ACT4478418/18.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 19"
+        },
+        {
+          "src": "/listings/ACT4478418/19.jpg",
+          "width": 2048,
+          "height": 1362,
+          "alt": "1102  Charlotte St, Clarksville, Austin, photo 20"
+        }
+      ],
       "isSample": false
     },
     {
